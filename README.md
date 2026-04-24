@@ -53,7 +53,6 @@ Project_1_Amazon_Prime_EDA/
 ├── credits.csv                             # Cast & crew credits (124,235 records)
 ├── titles.csv                              # Content metadata (9,871 titles)
 ├── Development_Code.ipynb                  # Main annotated Jupyter Notebook
-├── Explanatory_Video.mp4                   # Narrated video walkthrough
 ├── Sample_EDA_Submission_Template.ipynb    # EDA reference template (Labmentix)
 ├── Sample_ML_Submission_Template.ipynb     # ML reference template (Labmentix)
 └── README.md                               # You are here
